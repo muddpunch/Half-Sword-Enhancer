@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+
+*.user
+*.suo
+
+# Publish artifacts generated into the repo root by PublishDir=.\.
+/HalfSwordEnchancer.exe
+/HalfSwordEnchancer.pdb
+/GotowyProgram/
